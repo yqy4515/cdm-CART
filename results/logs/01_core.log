@@ -1,0 +1,35 @@
+01 baseline, parameters and corner stability
+02 structure/output experiment (fixed population and role resources)
+03 initial-condition slice and finite seeding
+04 role maintenance envelope
+05 finite shocks and policy response
+   policy P=0.05
+   policy P=0.075
+   policy P=0.1
+   policy P=0.175
+   policy P=0.25
+   policy P=0.4
+   policy P=0.6
+   policy P=0.8
+   policy P=1.0
+   direction M_only
+   direction O_only
+   direction R_only
+   direction environment
+   direction cooperation
+   direction joint
+   direction M_environment
+   direction O_environment
+06 parameter neighbourhood (400 LHS draws, no Sobol)
+07 coverage alternatives (scoped diagnostics)
+08 brief synthetic illustration
+09 original-R protocols for the three revised main-figure groups
+R-aligned formation: 31 x 31 slice, five seed types
+R-aligned two shocks: event at 1, end at 120
+R-aligned policy: 基准结构
+R-aligned policy: 三类等度
+R-aligned policy: 居民为高度角色
+R-aligned data complete
+10 figures from newly generated CSVs
+Matplotlib is building the font cache; this may take a moment.
+COMPLETE
