@@ -1,0 +1,5 @@
+"scenario","P","critical_joint_shock","monotone","recovery_time"
+"基准结构",0.1,0.10546875,TRUE,NA
+"基准结构",0.175,0.309375,TRUE,127.75
+"三类等度",0.1,0.328125,TRUE,39.25
+"居民为高度角色",1,0.32109375,TRUE,12

@@ -1,0 +1,3 @@
+"series","min_environment","recovered_high","threshold_safe","recovery_time"
+"moderate",0.726009742453086,TRUE,TRUE,18.2
+"severe",0.446009742453086,FALSE,FALSE,Inf
