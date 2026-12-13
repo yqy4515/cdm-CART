@@ -1,0 +1,37 @@
+{
+  "corners": "8 corners on the reported nonnegative environmental branch; weak role intervals are not strict stability at endpoints",
+  "structure_map": {
+    "nu_M": [
+      0.03,
+      0.6,
+      30
+    ],
+    "degree_M": [
+      2,
+      24,
+      30
+    ],
+    "nu_O": 0.25,
+    "degree_O": 8,
+    "degree_R": 4
+  },
+  "sensitivity": {
+    "event": 1,
+    "dt": 0.5,
+    "grid": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      0.95
+    ],
+    "refinements": 6,
+    "terminal_distance": 0.05,
+    "kind": "cooperation only",
+    "functions": {
+      "Linear": "e",
+      "Concave": "e/(.70+.30*e)",
+      "Mild convex": ".5*e+.5*e**2"
+    }
+  }
+}

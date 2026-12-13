@@ -1,0 +1,8 @@
+figure,sources,caption,generator
+A1_endpoints,corner_stability_policy_intervals.csv;payoff_components.csv,Eight corners at their nonnegative environmental branch; intervals concern weak role inequalities. Open markers do not establish strict stability at equality.,src/appendices.py
+A2_structural_scenarios,structural_scenarios.csv;structural_corner_stability.csv,Original four structural scenarios; fixed Qref. Population and degree jointly change in the equal-degree scenario; these are not isolated causal effects.,src/appendices.py
+A3_structure_map,structure_map.csv,Original population-degree domain; added policy-threshold panel distinguishes the correct binding role from the raw margin diagnostic. No complete attractor census.,src/appendices.py
+A4_role_formation,core/results/r_formation_trajectories.csv,Role-level decomposition of the main plot; same original R times and initial states. No new experiment.,src/appendices.py
+A5_role_shocks,core/results/r_shock_trajectories.csv,Role-level decomposition of the main plot; same original R times and initial states. No new experiment.,src/appendices.py
+A6_directional_thresholds,core/results/directional_thresholds.csv,"Auxiliary protocol T=1000, dt=.1, epsilon=.02, dwell=20. Circles show successful lower endpoints; full brackets remain in CSV. Search resolution is not integration error. These estimates do not replace main T=180 thresholds.",src/appendices.py
+A7_definition_sensitivity,sensitivity_definitions.csv,"Original R C1 protocol: cooperation-only loss; grid 0,.25,.50,.75,.95, six refinements, dt=.5, event t=1, terminal tolerance .05. V(e) forms are declared extensions.",src/appendices.py
