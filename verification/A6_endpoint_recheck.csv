@@ -1,0 +1,17 @@
+test,bound,amplitude,min_e,returned,success
+M_only,lower,0.9999755859375,0.829484369007455,True,True
+M_only,upper,1.0,0.8294838874575241,False,False
+O_only,lower,0.9999755859375,0.7581832030659386,True,True
+O_only,upper,1.0,0.758174178080195,False,False
+R_only,lower,0.9999755859375,0.5427629292366747,True,True
+R_only,upper,1.0,0.5427098082585512,False,False
+environment,lower,0.3460097424530859,0.5,True,True
+environment,upper,0.3460229694043451,0.4999867730487408,True,False
+cooperation,lower,0.8293212890625,0.5000195431769897,True,True
+cooperation,upper,0.829345703125,0.49999855890093103,True,False
+joint,lower,0.3460097424530859,0.5,True,True
+joint,upper,0.3460229694043451,0.4999867730487408,True,False
+M_environment,lower,0.3460097424530859,0.5,True,True
+M_environment,upper,0.3460229694043451,0.4999867730487408,True,False
+O_environment,lower,0.3460097424530859,0.5,True,True
+O_environment,upper,0.3460229694043451,0.4999867730487408,True,False

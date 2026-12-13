@@ -1,0 +1,17 @@
+test_RK4_against_independent_adaptive_integrator (__main__.ModelTests.test_RK4_against_independent_adaptive_integrator) ... ok
+test_R_trajectory_same_RK4_protocol (__main__.ModelTests.test_R_trajectory_same_RK4_protocol) ... ok
+test_against_original_R_equations_80_parameter_state_pairs (__main__.ModelTests.test_against_original_R_equations_80_parameter_state_pairs) ... ok
+test_bottleneck_uses_policy_threshold_not_raw_margin (__main__.ModelTests.test_bottleneck_uses_policy_threshold_not_raw_margin) ... ok
+test_edge_strategy_enumeration (__main__.ModelTests.test_edge_strategy_enumeration) ... ok
+test_immediate_safety_includes_time_zero (__main__.ModelTests.test_immediate_safety_includes_time_zero) ... ok
+test_jacobian_against_finite_difference (__main__.ModelTests.test_jacobian_against_finite_difference) ... ok
+test_known_baseline_and_equilibrium_residuals (__main__.ModelTests.test_known_baseline_and_equilibrium_residuals) ... ok
+test_recovery_requires_all_roles_and_dwell (__main__.ModelTests.test_recovery_requires_all_roles_and_dwell) ... ok
+test_state_domain_and_undirected_edge_validation (__main__.ModelTests.test_state_domain_and_undirected_edge_validation) ... ok
+test_threshold_edge_cases (__main__.ModelTests.test_threshold_edge_cases) ... ok
+test_zero_policy_slope_zero_margin_not_strictly_stable (__main__.ModelTests.test_zero_policy_slope_zero_margin_not_strictly_stable) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.425s
+
+OK

@@ -1,0 +1,66 @@
+{
+  "mode": "smoke",
+  "N": 256,
+  "graphs_per_family": 1,
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "pandas": "2.2.3",
+    "matplotlib": "3.11.0",
+    "networkx": "3.6.1",
+    "SALib": "1.4.8"
+  },
+  "elapsed_seconds": 266.39191007614136,
+  "stages": [
+    {
+      "stage": "01_core",
+      "seconds": 206.405
+    },
+    {
+      "stage": "02_model_tests",
+      "seconds": 1.022
+    },
+    {
+      "stage": "03_R_figure_tests",
+      "seconds": 0.235
+    },
+    {
+      "stage": "04_repair_validation",
+      "seconds": 6.597
+    },
+    {
+      "stage": "05_appendices",
+      "seconds": 6.412
+    },
+    {
+      "stage": "06_sobol_813",
+      "seconds": 14.839
+    },
+    {
+      "stage": "06_sobol_1813",
+      "seconds": 14.706
+    },
+    {
+      "stage": "07_network",
+      "seconds": 2.071
+    },
+    {
+      "stage": "08_robustness_figures",
+      "seconds": 2.195
+    },
+    {
+      "stage": "09_assemble",
+      "seconds": 0.248
+    },
+    {
+      "stage": "09b_publication_figures",
+      "seconds": 6.333
+    },
+    {
+      "stage": "10_validate_release",
+      "seconds": 5.309
+    }
+  ]
+}

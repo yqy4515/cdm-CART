@@ -1,0 +1,14 @@
+mkdir -p failed for path /Users/user/.matplotlib: [Errno 1] Operation not permitted: '/Users/user/.matplotlib'
+Matplotlib created a temporary cache directory at /var/folders/1w/5tvkq7_51fj5ycn39h_g82qh0000gn/T/matplotlib-b119yuri because there was an issue with the default path ({configdir}); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Matplotlib is building the font cache; this may take a moment.
+{
+  "core_reference_csvs": 27,
+  "core_max_abs_difference": 0,
+  "figure_count": 16,
+  "table_count": 11,
+  "node_rows": 396,
+  "repaired_csv_regression": "passed at 1e-10 absolute/relative tolerance",
+  "new_definition_sensitivity_half_dt_max_lower_difference": 1.1102230246251565e-16,
+  "duplicated_core_equations_identical": true,
+  "status": "passed"
+}

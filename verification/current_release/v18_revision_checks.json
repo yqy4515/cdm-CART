@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-27",
+  "scope": "Reviewer-response revision; presentation-only changes; no new numerical experiment",
+  "changed_python_source_files": [
+    "src/core/make_figures.py",
+    "src/publication/figure_clarity.py"
+  ],
+  "added_files": [
+    "LICENSE"
+  ],
+  "redrawn_figures": [
+    "Figure_2.png",
+    "Figure_2.pdf",
+    "Figure_A6.png",
+    "Figure_A6.pdf"
+  ],
+  "archive_verification": "PASS: 367 packaged files verified against package_manifest.json",
+  "quick_pipeline": "PASS: all 12 stages; release validation status passed",
+  "quick_core_reference_csvs": 27,
+  "quick_core_max_abs_difference": 0,
+  "quick_figure_count": 16,
+  "quick_table_count": 11,
+  "redrawn_figure_byte_identity_vs_frozen": true,
+  "data_and_axes_digests_unchanged": true,
+  "prior_full_experiment_date": "2026-10-10"
+}

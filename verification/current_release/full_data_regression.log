@@ -1,0 +1,11 @@
+{
+  "core_reference_csvs": 27,
+  "core_max_abs_difference": 0,
+  "figure_count": 16,
+  "table_count": 11,
+  "node_rows": 396,
+  "repaired_csv_regression": "passed at 1e-10 absolute/relative tolerance",
+  "new_definition_sensitivity_half_dt_max_lower_difference": 1.1102230246251565e-16,
+  "duplicated_core_equations_identical": true,
+  "status": "passed"
+}

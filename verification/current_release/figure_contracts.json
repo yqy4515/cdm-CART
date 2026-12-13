@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "figure_count": 16,
+  "checks": {
+    "figure_6_panels": "A, B",
+    "A2_stability_legend": "passed",
+    "A6": "8 exact successful lower endpoints, one series, five-decimal labels",
+    "A8_dot_legend": "passed",
+    "A9_seed_legend": "passed",
+    "A10_graph_0_endpoint_gap": 0.16868993773557228
+  }
+}

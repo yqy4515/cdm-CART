@@ -1,0 +1,272 @@
+{
+  "date": "2026-10-12",
+  "scope": "Existing full numerical CSV regression + fresh definition half-step check + all 16 canonical figure redraws; no full Sobol/node rerun on this date.",
+  "figure_pixel_matches": {
+    "1": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        810
+      ],
+      "changed_pixels_from_previous_release": false,
+      "sha256": "c6cbed62589541d65234731c2beb33dc3975783035ecb46e91f6447fbdfce347",
+      "data_and_axes_sha256": "719663386b837d8d75fba17a5285994624bec43b940288b66f9439522b4efe05"
+    },
+    "2": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1125
+      ],
+      "changed_pixels_from_previous_release": true,
+      "sha256": "9eafd184d02187f74457b38a1bf21ee333684081a7645c76472cb4d691559b95",
+      "data_and_axes_sha256": "c369d9c6c8846021fffd8a2fef2567ccce46c9aeb4eca3d8d335af467d3931a5"
+    },
+    "3": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1350
+      ],
+      "changed_pixels_from_previous_release": true,
+      "sha256": "fb1cac9a4f920ac9ac8e5982df78d0ba0a9f3cd94134786d8ebb07610b6d90b8",
+      "data_and_axes_sha256": "b24b78e640da0d2973dc7a51dcd29556418b5efb00f6e2c3847e85463a798495"
+    },
+    "4": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1035
+      ],
+      "changed_pixels_from_previous_release": false,
+      "sha256": "fd3b1cb0f68ec0d77608a39aab3e58d0299c1358d6a8c33bb700de5e719d3843",
+      "data_and_axes_sha256": "3e20431a62960501b5d6a969cf7179159767af3b9b69a9e8e929f4ef094e00f6"
+    },
+    "5": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1035
+      ],
+      "changed_pixels_from_previous_release": false,
+      "sha256": "26306d34c91ac7d458cdcb59479e993929897b476e5aead2c257b25dd40c2f5f",
+      "data_and_axes_sha256": "c3fcf1a5083ab46321b10da9e3bf76becaf6188af56eee5953f70a226a5f3b98"
+    },
+    "6": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1035
+      ],
+      "changed_pixels_from_previous_release": true,
+      "sha256": "83029d076efe8b03c515f54092f5a726ca5f2e91b3112d61d2eb5b95237a8119",
+      "data_and_axes_sha256": "b75bed104c04d947f6e83bb9929dbfac0a4f794bc9f1911fcf43599d667dd5d3"
+    },
+    "A1": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1350
+      ],
+      "changed_pixels_from_previous_release": false,
+      "sha256": "c604733e803577e610205fb644e5976f884653be3826e45d75ede2bdf35f6f53",
+      "data_and_axes_sha256": "a860e244c20db7afd42cfd03a1f295a4ba6d08a459c307e5d72f7e63ec1f3283"
+    },
+    "A2": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1125
+      ],
+      "changed_pixels_from_previous_release": false,
+      "sha256": "211eca3f00b42b8e6dfaf2ed1fc0d788a959d9ac3a3e9078fd77dd8223dd6d69",
+      "data_and_axes_sha256": "9dbb1396fba7e7e4aab3c8bfab2d57971e9ff4cc91482e8d9ccdc465fc8881af"
+    },
+    "A3": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1350
+      ],
+      "changed_pixels_from_previous_release": false,
+      "sha256": "4aaa13cbb7ad08586c25eaf0eea6b718a165106cf848453463536630b976f60e",
+      "data_and_axes_sha256": "01f71049c00c43932e0ca8df1d5ce73eacf4c7b6553cab7b655482fa5e4d2647"
+    },
+    "A4": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1125
+      ],
+      "changed_pixels_from_previous_release": false,
+      "sha256": "c399b2caed005ea860b3a00ee5d0253a55416bad8841037e64760624f0bc0cb0",
+      "data_and_axes_sha256": "d8fa2a2419ddcc3c1db361d2539c85fb53af946df40751e784232b3be8f1aade"
+    },
+    "A5": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1125
+      ],
+      "changed_pixels_from_previous_release": false,
+      "sha256": "8b4a5d0b73f63edcd5d90b42a5066c2f618b69fdd97c10e4063fbf0a1e31e003",
+      "data_and_axes_sha256": "8764d1b0b079744fea49432e07ba18a89df8c633d185828c001c1b05876bed80"
+    },
+    "A6": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1035
+      ],
+      "changed_pixels_from_previous_release": false,
+      "sha256": "7810b7e38a125fc2ec069bc2c7368ec8d0169df7c28a6091766171808fd8f81a",
+      "data_and_axes_sha256": "a0fdbc55bb54d63d06a93d0485547fa219ef09da387c73f26466631ab2dc5a55"
+    },
+    "A7": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1125
+      ],
+      "changed_pixels_from_previous_release": false,
+      "sha256": "12832337f6ac4dd7c3ec528e339a715222fb550e9d094ffb3ebeb9b4af612ebc",
+      "data_and_axes_sha256": "e69fdda493b79d8b86a0160008bdcd02880b848d9a15485f76aa98625311a975"
+    },
+    "A8": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1350
+      ],
+      "changed_pixels_from_previous_release": false,
+      "sha256": "6d396713664eed3f0d44380121fef44a086413a3e04b7931e985158856c63d3c",
+      "data_and_axes_sha256": "56b492eb9652aea7e71b7aae6b5d6388199b8042ee8456e4bfa5596c2c0c7b31"
+    },
+    "A9": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1350
+      ],
+      "changed_pixels_from_previous_release": false,
+      "sha256": "9da3a3eb91f305f7f1426cc5cfec21e1878fbcf0a21f93cb8d192dbec6d09fa9",
+      "data_and_axes_sha256": "1017c5230d5150bd1c46b3fe923d275a624e1802e30c42ac980f5b04a399f331"
+    },
+    "A10": {
+      "matches_current_manuscript_pixels": true,
+      "pixels": [
+        1890,
+        1350
+      ],
+      "changed_pixels_from_previous_release": false,
+      "sha256": "c165f084a15be5a2d125b7f1461d310814c4a2b2bcad85a14bf85393c1fde657",
+      "data_and_axes_sha256": "2349bcf9dd95b4961747193d5359e760c21e1cf8ed1f24b482ef0b9a07894035"
+    }
+  },
+  "unchanged_full_numerical_csv_count": 91,
+  "unchanged_full_numerical_csvs": [
+    "results/core/results/r_seed_trials.csv",
+    "results/core/results/corners.csv",
+    "results/core/results/r_shock_metrics.csv",
+    "results/core/results/shock_metrics.csv",
+    "results/core/results/r_seed_type_thresholds.csv",
+    "results/core/results/threshold_trials.csv",
+    "results/core/results/synthetic_case.csv",
+    "results/core/results/seed_repair_trials.csv",
+    "results/core/results/formation_window_check.csv",
+    "results/core/results/formation_slice.csv",
+    "results/core/results/coverage_checks.csv",
+    "results/core/results/structure_summary.csv",
+    "results/core/results/policy_response.csv",
+    "results/core/results/shock_trajectories.csv",
+    "results/core/results/case_shock_trajectory.csv",
+    "results/core/results/parameter_summary.csv",
+    "results/core/results/baseline.csv",
+    "results/core/results/seed_repair_summary.csv",
+    "results/core/results/r_policy_resilience_response.csv",
+    "results/core/results/r_shock_trajectories.csv",
+    "results/core/results/parameter_samples.csv",
+    "results/core/results/maintenance_envelope.csv",
+    "results/core/results/structure_curves.csv",
+    "results/core/results/r_formation_trajectories.csv",
+    "results/core/results/r_formation_slice.csv",
+    "results/core/results/formation_trajectories.csv",
+    "results/core/results/directional_thresholds.csv",
+    "results/appendices/Table_A1_parameters.csv",
+    "results/appendices/structural_corner_stability.csv",
+    "results/appendices/Table_A4_coverage.csv",
+    "results/appendices/Table_A3_LHS.csv",
+    "results/appendices/corner_stability_policy_intervals.csv",
+    "results/appendices/structure_map.csv",
+    "results/appendices/Table_A2_synthetic_case.csv",
+    "results/appendices/structural_scenarios.csv",
+    "results/appendices/Table_1_endpoint_diagnostics.csv",
+    "results/appendices/sensitivity_definitions.csv",
+    "results/appendices/payoff_components.csv",
+    "results/appendices/sensitivity_trials.csv",
+    "results/robustness/sobol_safety_bound_diagnostic.csv",
+    "results/robustness/random_N300_g11_node.csv",
+    "results/robustness/assortative_N300_g9_node.csv",
+    "results/robustness/random_N300_g10_node.csv",
+    "results/robustness/assortative_N300_g8_node.csv",
+    "results/robustness/random_N300_g2_node.csv",
+    "results/robustness/random_N300_g3_node.csv",
+    "results/robustness/network_node_all.csv",
+    "results/robustness/sobol_final_summary.csv",
+    "results/robustness/assortative_N300_g3_node.csv",
+    "results/robustness/assortative_N300_g2_node.csv",
+    "results/robustness/random_N300_g8_node.csv",
+    "results/robustness/random_N300_g9_node.csv",
+    "results/robustness/assortative_N300_g0_trajectories.csv",
+    "results/robustness/assortative_N300_g10_node.csv",
+    "results/robustness/assortative_N300_g11_node.csv",
+    "results/robustness/sobol_indices_all.csv",
+    "results/robustness/clustered_N300_g6_node.csv",
+    "results/robustness/clustered_N300_g7_node.csv",
+    "results/robustness/clustered_N300_g11_node.csv",
+    "results/robustness/clustered_N300_g10_node.csv",
+    "results/robustness/clustered_N300_g1_node.csv",
+    "results/robustness/clustered_N300_g0_node.csv",
+    "results/robustness/sobol_samples_N4096_s813.csv",
+    "results/robustness/network_graph_diagnostics.csv",
+    "results/robustness/network_node_summary.csv",
+    "results/robustness/random_N300_g5_node.csv",
+    "results/robustness/random_N300_g4_node.csv",
+    "results/robustness/sobol_nonnegative_PH_diagnostic.csv",
+    "results/robustness/assortative_N300_g4_node.csv",
+    "results/robustness/assortative_N300_g5_node.csv",
+    "results/robustness/sobol_output_diagnostics.csv",
+    "results/robustness/clustered_N300_g5_node.csv",
+    "results/robustness/clustered_N300_g4_node.csv",
+    "results/robustness/sobol_samples_N4096_s1813.csv",
+    "results/robustness/assortative_N300_g0_node.csv",
+    "results/robustness/assortative_N300_g1_node.csv",
+    "results/robustness/clustered_N300_g0_trajectories.csv",
+    "results/robustness/random_N300_g1_node.csv",
+    "results/robustness/random_N300_g0_node.csv",
+    "results/robustness/sobol_indices_N4096_s813.csv",
+    "results/robustness/sobol_metric_definition_diagnostics.csv",
+    "results/robustness/assortative_N300_g7_node.csv",
+    "results/robustness/assortative_N300_g6_node.csv",
+    "results/robustness/random_N300_g6_node.csv",
+    "results/robustness/random_N300_g7_node.csv",
+    "results/robustness/random_N300_g0_trajectories.csv",
+    "results/robustness/clustered_N300_g2_node.csv",
+    "results/robustness/clustered_N300_g3_node.csv",
+    "results/robustness/sobol_indices_N4096_s1813.csv",
+    "results/robustness/clustered_N300_g8_node.csv",
+    "results/robustness/clustered_N300_g9_node.csv"
+  ],
+  "model_equations_or_experiment_protocols_changed": false,
+  "full_sobol_and_network_recomputed_this_revision": false,
+  "previous_quick_pipeline_date": "2026-10-11",
+  "full_numerical_run_date": "2026-10-10",
+  "current_figure_contracts": "passed",
+  "current_existing_full_data_regression": "passed at atol/rtol 1e-10; core maximum absolute difference 0",
+  "canonical_plot_sources_only": true,
+  "changed_python_source_files": [
+    "src/core/make_figures.py",
+    "src/core/r_figure_plots.py",
+    "src/publication/export_figures.py"
+  ]
+}

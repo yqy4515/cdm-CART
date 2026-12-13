@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-13",
+  "scope": "Editorial synchronization; no new numerical experiment execution",
+  "changed_python_source_files": [
+    "src/assemble.py"
+  ],
+  "experiment_csvs_byte_identical": 91,
+  "english_manuscript_images_byte_identical": 16,
+  "bibliography_anchors": 41,
+  "table_2_generated_from_current_source": true,
+  "scenario_definitions_verified_against": [
+    "src/appendices.py",
+    "src/core/r_figure_protocol.py",
+    "src/core/run_all.py"
+  ],
+  "prior_full_experiment_date": "2026-10-10"
+}

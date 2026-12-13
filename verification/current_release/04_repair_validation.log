@@ -1,0 +1,41 @@
+Equations, input mapping and Ishigami passed
+Sobol trajectory and threshold numerical checks passed
+{
+  "batched_rhs_vs_core_max_error": 1.942890293094024e-16,
+  "actual_input_bounds_checks": "passed",
+  "Ishigami_S1": [
+    0.31309190485634913,
+    0.4425890165466227,
+    0.0002357113027186192
+  ],
+  "Ishigami_ST": [
+    0.5573743963572484,
+    0.44227224106807117,
+    0.24362194543479845
+  ],
+  "threshold_dt_half_max_difference": 0.0,
+  "threshold_refinement_max_difference": 0.0022705078125000444,
+  "shock_RK4_vs_DOP853_max_final_error": 8.745170173574124e-07,
+  "network_checks": [
+    {
+      "family": "random",
+      "rhs_error": 3.552713678800501e-15,
+      "output_error": 7.438494264988549e-15,
+      "halfdt_error": 1.309322911098587e-07
+    },
+    {
+      "family": "assortative",
+      "rhs_error": 2.0539125955565396e-15,
+      "output_error": 4.3298697960381105e-15,
+      "halfdt_error": 1.969334026297176e-05
+    },
+    {
+      "family": "clustered",
+      "rhs_error": 3.941291737419306e-15,
+      "output_error": 8.326672684688674e-15,
+      "halfdt_error": 4.859523073455496e-07
+    }
+  ],
+  "scope": "Equation identities, estimator benchmark, fixed-seed graph repeat and half-step integration checks.",
+  "status": "passed"
+}
