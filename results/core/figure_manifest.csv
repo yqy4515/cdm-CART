@@ -1,0 +1,7 @@
+figure,title,data_sources,generator
+figure_01,Model feedback and analytical objects,,make_figures.py
+figure_02,Participation and relational output,structure_curves.csv;structure_summary.csv,make_figures.py
+figure_03,"Original R formation slice, 300-time trajectories and five seed types",r_formation_slice.csv;r_formation_trajectories.csv;r_seed_type_thresholds.csv,r_figure_plots.py
+figure_04,Role-specific maintenance envelope,maintenance_envelope.csv,make_figures.py
+figure_05,Original R moderate and severe shocks through time 120,r_shock_trajectories.csv,r_figure_plots.py
+figure_06,Original R policy response in three structures through time 180,r_policy_resilience_response.csv,r_figure_plots.py

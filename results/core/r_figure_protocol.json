@@ -1,0 +1,73 @@
+{
+  "authority": "Original R scripts 07 and 09; only previously identified figure differences",
+  "formation": {
+    "x_grid": [
+      0.01,
+      0.99,
+      31
+    ],
+    "e_grid": [
+      0.05,
+      0.95,
+      31
+    ],
+    "initial_horizon": 180,
+    "mixed_extended_horizon": 900,
+    "dt": 0.5,
+    "high_x": 0.9,
+    "high_e": 0.72,
+    "low_x": 0.1,
+    "low_e": 0.5,
+    "trajectory_T": 300,
+    "trajectory_dt": 0.25,
+    "seed_grid": [
+      0.01,
+      0.99,
+      33
+    ],
+    "repair_fraction": 0.55
+  },
+  "shock": {
+    "T": 120,
+    "dt": 0.2,
+    "event_time": 1,
+    "cooperation_environment_losses": [
+      [
+        0.22,
+        0.12
+      ],
+      [
+        0.8,
+        0.4
+      ]
+    ],
+    "epsilon": 0.03,
+    "ecrit": 0.5
+  },
+  "policy": {
+    "P_grid": [
+      0.1,
+      1,
+      13
+    ],
+    "T": 180,
+    "threshold_dt": 0.5,
+    "shock_grid": [
+      0,
+      0.75,
+      0.075
+    ],
+    "refine_steps": 5,
+    "threshold_epsilon": 0.02,
+    "endpoint_tolerance": 0.05,
+    "recovery_dt": 0.25,
+    "recovery_epsilon": 0.03,
+    "recovery_losses": [
+      0.2,
+      0.12
+    ],
+    "recovery_rule": "first entry remaining within epsilon until end; time measured from event t=1; no added dwell requirement"
+  },
+  "integration": "RK4 with R-compatible state clipping and event splitting; exact high equilibrium before t=1",
+  "interpretation": "Finite observation windows; a mean trajectory is a plot only, recovery checks all four coordinates."
+}

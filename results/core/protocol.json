@@ -1,0 +1,17 @@
+{
+  "dt": 0.1,
+  "formation_T": 2000.0,
+  "shock_T": 1000.0,
+  "epsilon": 0.02,
+  "dwell": 20.0,
+  "sample_dt": 1.0,
+  "safety_line": 0.5,
+  "seed": 813,
+  "lhs_n": 400,
+  "basin_n": 17,
+  "threshold_grid_n": 41,
+  "refine_steps": 10,
+  "threshold_semantics": "finite-window safe return; grid monotonicity checked; bracket resolution is not a proof",
+  "shock_semantics": "instantaneous feasible additive loss from exact high equilibrium; no pre-run or clipping",
+  "scope": "Long-window auxiliary experiments; main figures 03, 05, 06 use r_figure_protocol.json"
+}

@@ -1,0 +1,120 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "scipy": "1.17.1",
+  "matplotlib": "3.11.0",
+  "stages": [
+    {
+      "stage": "01 baseline, parameters and corner stability",
+      "elapsed_seconds": 0.001
+    },
+    {
+      "stage": "02 structure/output experiment (fixed population and role resources)",
+      "elapsed_seconds": 0.005
+    },
+    {
+      "stage": "03 initial-condition slice and finite seeding",
+      "elapsed_seconds": 0.008
+    },
+    {
+      "stage": "04 role maintenance envelope",
+      "elapsed_seconds": 8.092
+    },
+    {
+      "stage": "05 finite shocks and policy response",
+      "elapsed_seconds": 8.1
+    },
+    {
+      "stage": "   policy P=0.05",
+      "elapsed_seconds": 9.043
+    },
+    {
+      "stage": "   policy P=0.075",
+      "elapsed_seconds": 10.942
+    },
+    {
+      "stage": "   policy P=0.1",
+      "elapsed_seconds": 21.225
+    },
+    {
+      "stage": "   policy P=0.175",
+      "elapsed_seconds": 31.616
+    },
+    {
+      "stage": "   policy P=0.25",
+      "elapsed_seconds": 41.996
+    },
+    {
+      "stage": "   policy P=0.4",
+      "elapsed_seconds": 52.39
+    },
+    {
+      "stage": "   policy P=0.6",
+      "elapsed_seconds": 62.799
+    },
+    {
+      "stage": "   policy P=0.8",
+      "elapsed_seconds": 73.249
+    },
+    {
+      "stage": "   policy P=1.0",
+      "elapsed_seconds": 83.673
+    },
+    {
+      "stage": "   direction M_only",
+      "elapsed_seconds": 94.126
+    },
+    {
+      "stage": "   direction O_only",
+      "elapsed_seconds": 103.728
+    },
+    {
+      "stage": "   direction R_only",
+      "elapsed_seconds": 113.364
+    },
+    {
+      "stage": "   direction environment",
+      "elapsed_seconds": 122.937
+    },
+    {
+      "stage": "   direction cooperation",
+      "elapsed_seconds": 132.554
+    },
+    {
+      "stage": "   direction joint",
+      "elapsed_seconds": 142.158
+    },
+    {
+      "stage": "   direction M_environment",
+      "elapsed_seconds": 151.76
+    },
+    {
+      "stage": "   direction O_environment",
+      "elapsed_seconds": 161.379
+    },
+    {
+      "stage": "06 parameter neighbourhood (400 LHS draws, no Sobol)",
+      "elapsed_seconds": 171.002
+    },
+    {
+      "stage": "07 coverage alternatives (scoped diagnostics)",
+      "elapsed_seconds": 171.175
+    },
+    {
+      "stage": "08 brief synthetic illustration",
+      "elapsed_seconds": 174.607
+    },
+    {
+      "stage": "09 original-R protocols for the three revised main-figure groups",
+      "elapsed_seconds": 177.176
+    },
+    {
+      "stage": "10 figures from newly generated CSVs",
+      "elapsed_seconds": 186.829
+    }
+  ],
+  "elapsed_seconds": 196.96,
+  "input_sha256": "d8556ad90b226a4a9fb57c980e06386e2b331183fde5cdf2a61152468a23feba"
+}

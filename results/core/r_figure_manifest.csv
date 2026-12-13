@@ -1,0 +1,4 @@
+python_figure,original_R_figure,panels,data
+figure_03,图04,A B C,r_formation_slice;r_formation_trajectories;r_seed_type_thresholds
+figure_05,图07,A B,r_shock_trajectories
+figure_06,图07,A B,r_policy_resilience_response
