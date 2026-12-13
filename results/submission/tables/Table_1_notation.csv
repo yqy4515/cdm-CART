@@ -1,0 +1,12 @@
+symbol,meaning,interpretation
+"x_M,x_O,x_R",Role participation shares,State variables; not latent attitudes
+e,Environmental condition,"Normalized stock, not observed water quality"
+"nu,d,Omega","Role shares, degrees and mixing",Fixed baseline structure; undirected edge balance
+"R,chi",Role resource and per-edge resource,chi=R/d; baseline R=1
+"delta,kappa",Production curvature and allocation,Baseline convex production; kappa blends equal sharing
+"Q,Q_ref,C,H,A","Output, reference, capacity, utilization, action",Q_ref fixed across comparisons; A=C H
+"P,r,psi","Policy intensity, coverage and responsiveness",P exogenous; baseline manager-mediated coverage
+"B,b,c","Environmental valuation, private benefit, cost",Assumed normalized parameters
+"rho,gamma,theta,mu","Regeneration, restoration, pressure and action effectiveness",Environmental feedback; mu C <= 1
+"P_H,a and P_H",Role and system maintenance thresholds,Signed role thresholds; system maximum
+"e_crit,T,epsilon","Safety line, time window and return tolerance",Protocol-specific operational choices

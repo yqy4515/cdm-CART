@@ -1,0 +1,11 @@
+experiment,horizon,dt,definition
+Main formation slice,180; unresolved rerun from same start to 900,.5,31 x 31; high every x>=.9 and e>=.72; low every x<=.1 and e<=.5
+Main formation paths,300,.25,Two neighboring states; trajectories are illustrations
+Seed scans,180/900,.5,33 points .01-.99; 5 directions; repair .55 of environmental gap
+Main shock paths,120,.2,Event t=1; role/environment losses .22/.12 and .80/.40; return .03 until end
+Main policy tolerance,180,.5,Event t=1; equal four-state loss; terminal distance .05; e>=.5; grid .075 plus 5 refinements
+Main policy recovery,180,.25,"Loss .20/.12; recovery .03 until end; 13 P values, 3 structures"
+Auxiliary directional thresholds,1000,.1,8 directions; lower-endpoint estimates; brackets in CSV; tolerance .02; dwell20; no clipping; separate from main
+Definition sensitivity,120/180/260,.5,"Cooperation-only; grid 0,.25,.50,.75,.95; six refinements; terminal .05"
+Sobol,180,.5,2 scrambles; base N4096; 9 independent uniform inputs; 45056 rows/seed
+Matched node maintenance/formation/shock,180/300/119,.5,300 nodes; 12 graphs/family; random/assortative/clustered; all-role classification

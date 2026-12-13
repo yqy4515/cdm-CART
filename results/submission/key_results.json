@@ -1,0 +1,19 @@
+{
+  "eL": 0.3,
+  "eH": 0.8460097424530859,
+  "P_H": 0.0645187499039461,
+  "formation_counts": {
+    "high": 848,
+    "low": 100,
+    "mixed": 13
+  },
+  "structure_grid_points": 900,
+  "raw_margin_vs_threshold_disagreements": 150,
+  "binding_role_counts": {
+    "M": 810,
+    "O": 90
+  },
+  "sobol_base_N": 4096,
+  "graphs_per_family": 12,
+  "expected_node_rows": 396
+}

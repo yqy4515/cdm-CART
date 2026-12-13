@@ -1,0 +1,72 @@
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>experiment</th>
+      <th>horizon</th>
+      <th>dt</th>
+      <th>definition</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Main formation slice</td>
+      <td>180; unresolved rerun from same start to 900</td>
+      <td>.5</td>
+      <td>31 x 31; high every x&gt;=.9 and e&gt;=.72; low every x&lt;=.1 and e&lt;=.5</td>
+    </tr>
+    <tr>
+      <td>Main formation paths</td>
+      <td>300</td>
+      <td>.25</td>
+      <td>Two neighboring states; trajectories are illustrations</td>
+    </tr>
+    <tr>
+      <td>Seed scans</td>
+      <td>180/900</td>
+      <td>.5</td>
+      <td>33 points .01-.99; 5 directions; repair .55 of environmental gap</td>
+    </tr>
+    <tr>
+      <td>Main shock paths</td>
+      <td>120</td>
+      <td>.2</td>
+      <td>Event t=1; role/environment losses .22/.12 and .80/.40; return .03 until end</td>
+    </tr>
+    <tr>
+      <td>Main policy tolerance</td>
+      <td>180</td>
+      <td>.5</td>
+      <td>Event t=1; equal four-state loss; terminal distance .05; e&gt;=.5; grid .075 plus 5 refinements</td>
+    </tr>
+    <tr>
+      <td>Main policy recovery</td>
+      <td>180</td>
+      <td>.25</td>
+      <td>Loss .20/.12; recovery .03 until end; 13 P values, 3 structures</td>
+    </tr>
+    <tr>
+      <td>Auxiliary directional thresholds</td>
+      <td>1000</td>
+      <td>.1</td>
+      <td>8 directions; lower-endpoint estimates; brackets in CSV; tolerance .02; dwell20; no clipping; separate from main</td>
+    </tr>
+    <tr>
+      <td>Definition sensitivity</td>
+      <td>120/180/260</td>
+      <td>.5</td>
+      <td>Cooperation-only; grid 0,.25,.50,.75,.95; six refinements; terminal .05</td>
+    </tr>
+    <tr>
+      <td>Sobol</td>
+      <td>180</td>
+      <td>.5</td>
+      <td>2 scrambles; base N4096; 9 independent uniform inputs; 45056 rows/seed</td>
+    </tr>
+    <tr>
+      <td>Matched node maintenance/formation/shock</td>
+      <td>180/300/119</td>
+      <td>.5</td>
+      <td>300 nodes; 12 graphs/family; random/assortative/clustered; all-role classification</td>
+    </tr>
+  </tbody>
+</table>

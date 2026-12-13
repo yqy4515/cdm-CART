@@ -1,0 +1,272 @@
+{
+  "en_1": {
+    "file": "submission/figures/Figure_1.png",
+    "pixels": [
+      1890,
+      810
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "719663386b837d8d75fba17a5285994624bec43b940288b66f9439522b4efe05",
+    "axes": 1,
+    "clarity_changes": [],
+    "smallest_text_pt": 7.8
+  },
+  "en_2": {
+    "file": "submission/figures/Figure_2.png",
+    "pixels": [
+      1890,
+      1125
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "c369d9c6c8846021fffd8a2fef2567ccce46c9aeb4eca3d8d335af467d3931a5",
+    "axes": 2,
+    "clarity_changes": [],
+    "smallest_text_pt": 7.0
+  },
+  "en_4": {
+    "file": "submission/figures/Figure_4.png",
+    "pixels": [
+      1890,
+      1035
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "3e20431a62960501b5d6a969cf7179159767af3b9b69a9e8e929f4ef094e00f6",
+    "axes": 1,
+    "clarity_changes": [],
+    "smallest_text_pt": 7.5
+  },
+  "en_3": {
+    "file": "submission/figures/Figure_3.png",
+    "pixels": [
+      1890,
+      1350
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "b24b78e640da0d2973dc7a51dcd29556418b5efb00f6e2c3847e85463a798495",
+    "axes": 3,
+    "clarity_changes": [],
+    "smallest_text_pt": 8.0
+  },
+  "en_5": {
+    "file": "submission/figures/Figure_5.png",
+    "pixels": [
+      1890,
+      1035
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "c3fcf1a5083ab46321b10da9e3bf76becaf6188af56eee5953f70a226a5f3b98",
+    "axes": 2,
+    "clarity_changes": [],
+    "smallest_text_pt": 7.5
+  },
+  "en_6": {
+    "file": "submission/figures/Figure_6.png",
+    "pixels": [
+      1890,
+      1035
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "b75bed104c04d947f6e83bb9929dbfac0a4f794bc9f1911fcf43599d667dd5d3",
+    "axes": 2,
+    "clarity_changes": [
+      "Independent figure panels relabeled A and B; numerical axes unchanged."
+    ],
+    "smallest_text_pt": 8.0
+  },
+  "en_A1": {
+    "file": "submission/figures/Figure_A1.png",
+    "pixels": [
+      1890,
+      1350
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "a860e244c20db7afd42cfd03a1f295a4ba6d08a459c307e5d72f7e63ec1f3283",
+    "axes": 3,
+    "clarity_changes": [
+      "Legends explain stability colors, interval markers, infeasible crosses and baseline line."
+    ],
+    "smallest_text_pt": 7.0
+  },
+  "en_A2": {
+    "file": "submission/figures/Figure_A2.png",
+    "pixels": [
+      1890,
+      1125
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "9dbb1396fba7e7e4aab3c8bfab2d57971e9ff4cc91482e8d9ccdc465fc8881af",
+    "axes": 2,
+    "clarity_changes": [
+      "Panel A stability legend and role-code axis added; colors are distinct from panel B role categories."
+    ],
+    "smallest_text_pt": 7.0
+  },
+  "en_A3": {
+    "file": "submission/figures/Figure_A3.png",
+    "pixels": [
+      1890,
+      1350
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "01f71049c00c43932e0ca8df1d5ce73eacf4c7b6553cab7b655482fa5e4d2647",
+    "axes": 3,
+    "clarity_changes": [],
+    "smallest_text_pt": 7.5
+  },
+  "en_A4": {
+    "file": "submission/figures/Figure_A4.png",
+    "pixels": [
+      1890,
+      1125
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "d8fa2a2419ddcc3c1db361d2539c85fb53af946df40751e784232b3be8f1aade",
+    "axes": 2,
+    "clarity_changes": [],
+    "smallest_text_pt": 7.0
+  },
+  "en_A5": {
+    "file": "submission/figures/Figure_A5.png",
+    "pixels": [
+      1890,
+      1125
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "8764d1b0b079744fea49432e07ba18a89df8c633d185828c001c1b05876bed80",
+    "axes": 2,
+    "clarity_changes": [],
+    "smallest_text_pt": 7.0
+  },
+  "en_A6": {
+    "file": "submission/figures/Figure_A6.png",
+    "pixels": [
+      1890,
+      1035
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "a0fdbc55bb54d63d06a93d0485547fa219ef09da387c73f26466631ab2dc5a55",
+    "axes": 1,
+    "clarity_changes": [
+      "One point per direction: exact successful lower endpoint at the category center. Upper endpoints remain in directional_thresholds.csv; bracket width <=2.45e-5 is search resolution, not an integration-error bound or confidence interval. Single-role annotations round to 1.000; complete withdrawal remains unsuccessful."
+    ],
+    "smallest_text_pt": 7.0
+  },
+  "en_A7": {
+    "file": "submission/figures/Figure_A7.png",
+    "pixels": [
+      1890,
+      1125
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "e69fdda493b79d8b86a0160008bdcd02880b848d9a15485f76aa98625311a975",
+    "axes": 2,
+    "clarity_changes": [],
+    "smallest_text_pt": 7.0
+  },
+  "en_A8": {
+    "file": "submission/figures/Figure_A8.png",
+    "pixels": [
+      1890,
+      1350
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "56b492eb9652aea7e71b7aae6b5d6388199b8042ee8456e4bfa5596c2c0c7b31",
+    "axes": 3,
+    "clarity_changes": [
+      "Black-dot legend added; dots are individual scramble estimates, not confidence bounds."
+    ],
+    "smallest_text_pt": 7.0
+  },
+  "en_A9": {
+    "file": "submission/figures/Figure_A9.png",
+    "pixels": [
+      1890,
+      1350
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "1017c5230d5150bd1c46b3fe923d275a624e1802e30c42ac980f5b04a399f331",
+    "axes": 3,
+    "clarity_changes": [
+      "Solid/dashed scramble legend restored after abbreviated panel titles."
+    ],
+    "smallest_text_pt": 7.0
+  },
+  "en_A10": {
+    "file": "submission/figures/Figure_A10.png",
+    "pixels": [
+      1890,
+      1350
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_cm": 16.002,
+    "data_and_axes_sha256": "2349bcf9dd95b4961747193d5359e760c21e1cf8ed1f24b482ef0b9a07894035",
+    "axes": 3,
+    "clarity_changes": [
+      "Legend distinguishes role-model and all-node thresholds. Graph 0 endpoint gap is 0.168689938, distinct from the across-graph maximum."
+    ],
+    "smallest_text_pt": 7.0
+  }
+}

@@ -1,0 +1,20 @@
+parameter,value,status,source
+nu,"[0.05, 0.25, 0.7]",assumed or fixed normalization,src/core/paper1_model.py:baseline
+degree,"[12.0, 8.0, 4.0]",assumed or fixed normalization,src/core/paper1_model.py:baseline
+R,"[1.0, 1.0, 1.0]",assumed or fixed normalization,src/core/paper1_model.py:baseline
+B,1.0,assumed or fixed normalization,src/core/paper1_model.py:baseline
+delta,2.0,assumed or fixed normalization,src/core/paper1_model.py:baseline
+kappa,0.35,assumed or fixed normalization,src/core/paper1_model.py:baseline
+P,0.8,assumed or fixed normalization,src/core/paper1_model.py:baseline
+rL,0.2,assumed or fixed normalization,src/core/paper1_model.py:baseline
+rH,0.9,assumed or fixed normalization,src/core/paper1_model.py:baseline
+b,"[0.02, 0.02, 0.02]",assumed or fixed normalization,src/core/paper1_model.py:baseline
+psi,"[0.22, 0.15, 0.08]",assumed or fixed normalization,src/core/paper1_model.py:baseline
+cost,"[0.3, 0.25, 0.2]",assumed or fixed normalization,src/core/paper1_model.py:baseline
+rho,1.0,assumed or fixed normalization,src/core/paper1_model.py:baseline
+gamma,0.5,assumed or fixed normalization,src/core/paper1_model.py:baseline
+theta,0.7,assumed or fixed normalization,src/core/paper1_model.py:baseline
+mu,0.65,assumed or fixed normalization,src/core/paper1_model.py:baseline
+coverage_weights,"[1.0, 0.0, 0.0]",assumed or fixed normalization,src/core/paper1_model.py:baseline
+Q_ref,0.7980679017258203,assumed or fixed normalization,src/core/paper1_model.py:baseline
+Omega,"[[0.11111111111111112, 0.37037037037037035, 0.5185185185185185], [0.11111111111111112, 0.37037037037037035, 0.5185185185185185], [0.11111111111111112, 0.37037037037037035, 0.5185185185185185]]",assumed or fixed normalization,src/core/paper1_model.py:baseline
