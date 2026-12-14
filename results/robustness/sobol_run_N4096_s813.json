@@ -1,0 +1,64 @@
+{
+  "N": 4096,
+  "seed": 813,
+  "rows": 45056,
+  "seconds": 252.33174991607666,
+  "problem": {
+    "num_vars": 9,
+    "names": [
+      "delta",
+      "kappa",
+      "b",
+      "psi_scale",
+      "cost_scale",
+      "rho",
+      "gamma",
+      "theta",
+      "mu"
+    ],
+    "bounds": [
+      [
+        1.4,
+        2.6
+      ],
+      [
+        0.1,
+        0.6
+      ],
+      [
+        0.0,
+        0.05
+      ],
+      [
+        0.7,
+        1.3
+      ],
+      [
+        0.8,
+        1.2
+      ],
+      [
+        0.7,
+        1.3
+      ],
+      [
+        0.35,
+        0.7
+      ],
+      [
+        0.5,
+        0.9
+      ],
+      [
+        0.5,
+        0.8
+      ]
+    ],
+    "sample_scaled": true
+  },
+  "dt": 0.5,
+  "T": 180,
+  "refinements": 5,
+  "empty_count": 0,
+  "code_hash": "3a29f640ef71b2f4ee5903ac67453ab40032f80cae7518f7617f55a7f9da5dc0"
+}
