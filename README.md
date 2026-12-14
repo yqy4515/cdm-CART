@@ -71,4 +71,4 @@ See `docs/reproducibility.md` for the precise scope and dates of numerical and p
 
 ## Deposit
 
-The extracted folder can be used as a GitHub repository root; it has not been published. A provisional MIT `LICENSE` is included, with the copyright holder recorded as "the Paper1 authors" pending confirmation by all authors; the authors should confirm the holder and add real citation details and any DOI before public deposit. No invented authors or DOI are supplied. The administrative manuscript submission files remain separate from this reproduction repository.
+The extracted folder can be used as a GitHub repository root; it has not been published. A provisional MIT `LICENSE` is included, with the copyright holder recorded as "the Paper authors" pending confirmation by all authors; the authors should confirm the holder and add real citation details and any DOI before public deposit. No invented authors or DOI are supplied. The administrative manuscript submission files remain separate from this reproduction repository.
